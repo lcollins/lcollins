@@ -1,1 +1,22 @@
 ![lcollins's GitHub Banner](https://raw.githubusercontent.com/lcollins/lcollins/main/lcollins-readme-banner.png)
+
+## Hi, I'm Luke 👋
+
+Principal DevOps Architect helping teams ship to Kubernetes in a way that's repeatable, auditable and a little less stressful.
+
+### 🔭 What I work on
+- 🔁 **GitOps**: Argo CD, Kustomize, Helm, promoting releases from dev to prod
+- ☸️ **Kubernetes & service mesh**: Istio, Kiali
+- 🛠️ **Platform engineering**: golden paths, automation, developer experience
+- 🏠 **Homelab**: Home Assistant and friends
+
+### ✍️ Latest writing
+- [Stop Deploying, Start Merging: GitOps with Argo CD and Kustomize](https://medium.com/@lcollins88)
+
+### 📫 Find me
+[![Medium](https://img.shields.io/badge/Medium-000000?logo=medium&logoColor=white)](https://medium.com/@lcollins88)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/collins-luke/)
+[![Mastodon](https://img.shields.io/badge/Mastodon-6364FF?logo=mastodon&logoColor=white)](https://mastodon.ie/@lcollins)
+[![Website](https://img.shields.io/badge/lcollins.io-222222?logo=googlechrome&logoColor=white)](https://lcollins.io)
+
+**Tech:** Kubernetes · Argo CD · Kustomize · Helm · Istio · Terraform · GitHub Actions
