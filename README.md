@@ -17,6 +17,5 @@ Principal DevOps Architect helping teams ship to Kubernetes in a way that's repe
 [![Medium](https://img.shields.io/badge/Medium-000000?logo=medium&logoColor=white)](https://medium.com/@lcollins88)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/collins-luke/)
 [![Mastodon](https://img.shields.io/badge/Mastodon-6364FF?logo=mastodon&logoColor=white)](https://mastodon.ie/@lcollins)
-[![Website](https://img.shields.io/badge/lcollins.io-222222?logo=googlechrome&logoColor=white)](https://lcollins.io)
 
 **Tech:** Kubernetes · Argo CD · Kustomize · Helm · Istio · Terraform · GitHub Actions
