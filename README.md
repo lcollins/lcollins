@@ -11,7 +11,7 @@ Principal DevOps Architect helping teams ship to Kubernetes in a way that's repe
 - 🏠 **Homelab**: Home Assistant and friends
 
 ### ✍️ Latest writing
-- [Stop Deploying, Start Merging: GitOps with Argo CD and Kustomize](https://medium.com/@lcollins88)
+- [Securing private endpoints in Kubernetes with Traefik and Tailscale](https://medium.com/@lcollins88)
 
 ### 📫 Find me
 [![Medium](https://img.shields.io/badge/Medium-000000?logo=medium&logoColor=white)](https://medium.com/@lcollins88)
